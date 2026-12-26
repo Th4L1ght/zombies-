@@ -29,7 +29,6 @@ public class LobberZombie extends EarthZombie {
         double dz = target.getZ() - this.getZ();
         flesh.shoot(dx, dy + Math.sqrt(dx * dx + dz * dz) * 0.2, dz, 1.1F, 6.0F);
         this.level().addFreshEntity(flesh);
-        this.swing(InteractionHand.MAIN_HAND);
         this.playSound(SoundEvents.SNOWBALL_THROW, 1.0F, 0.6F);
     }
 
