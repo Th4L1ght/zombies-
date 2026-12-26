@@ -1,0 +1,11 @@
+{
+  "entity.dungeonsdrowned.dark_drowned": "Dark Drowned",
+  "item.dungeonsdrowned.dark_drowned_spawn_egg": "Uovo generatore di Dark Drowned",
+  "entity.dungeonsdrowned.pale_drowned": "Pale Drowned",
+  "item.dungeonsdrowned.pale_drowned_spawn_egg": "Uovo generatore di Pale Drowned",
+  "entity.dungeonsdrowned.bouldering_zombie": "Bouldering Zombie",
+  "item.dungeonsdrowned.bouldering_zombie_spawn_egg": "Uovo generatore di Bouldering Zombie",
+  "entity.dungeonsdrowned.rotten_flesh_projectile": "Carne marcia",
+  "entity.dungeonsdrowned.lobber_zombie": "Lobber Zombie",
+  "item.dungeonsdrowned.lobber_zombie_spawn_egg": "Uovo generatore di Lobber Zombie"
+}

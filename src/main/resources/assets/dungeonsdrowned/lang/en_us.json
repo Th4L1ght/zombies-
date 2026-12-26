@@ -1,0 +1,11 @@
+{
+  "entity.dungeonsdrowned.dark_drowned": "Dark Drowned",
+  "item.dungeonsdrowned.dark_drowned_spawn_egg": "Dark Drowned Spawn Egg",
+  "entity.dungeonsdrowned.pale_drowned": "Pale Drowned",
+  "item.dungeonsdrowned.pale_drowned_spawn_egg": "Pale Drowned Spawn Egg",
+  "entity.dungeonsdrowned.bouldering_zombie": "Bouldering Zombie",
+  "item.dungeonsdrowned.bouldering_zombie_spawn_egg": "Bouldering Zombie Spawn Egg",
+  "entity.dungeonsdrowned.rotten_flesh_projectile": "Rotten Flesh",
+  "entity.dungeonsdrowned.lobber_zombie": "Lobber Zombie",
+  "item.dungeonsdrowned.lobber_zombie_spawn_egg": "Lobber Zombie Spawn Egg"
+}
