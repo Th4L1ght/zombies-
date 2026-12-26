@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "dungeonsdrowned",
+  "version": "${version}",
+  "name": "Dungeons Drowned",
+  "description": "Aggiunge il Dark Drowned e il Pale Drowned di Minecraft Dungeons.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["it.dungeonsdrowned.DungeonsDrowned"],
+    "client": ["it.dungeonsdrowned.client.DungeonsDrownedClient"]
+  },
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
